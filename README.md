@@ -11,6 +11,10 @@ interface** backed by a **LangGraph agent** running on **Groq (gemma2-9b-it)**.
 - LLM: Groq `gemma2-9b-it` (via `langchain-groq`)
 - Database: PostgreSQL (or SQLite for local quick-start)
 
+## Database
+This project uses Supabase (Postgres). Set DATABASE_URL in .env as:
+postgresql+psycopg://user:password@host:port/dbname
+
 ## Why this design
 A field rep's real workflow is messy — they either want to fill a quick form after a
 visit, or they want to just *talk* about what happened ("saw Dr. Sharma, gave samples,
